@@ -1,0 +1,6 @@
+add a student
+enter name, email, and course
+display students as cards
+search students
+delete students
+save students in localStorage

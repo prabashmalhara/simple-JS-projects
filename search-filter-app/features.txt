@@ -1,0 +1,6 @@
+searching
+filtering
+arrays
+DOM rendering
+input events
+case-insensitive matching

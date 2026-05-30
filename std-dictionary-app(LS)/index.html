@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Directory App</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main class="container">
+      <h1>Student Directory</h1>
+
+      <form id="studentForm" class="student-form">
+        <input type="text" id="nameInput" placeholder="Student name">
+        <input type="email" id="emailInput" placeholder="Student email">
+        <input type="text" id="courseInput" placeholder="Course name">
+
+        <button type="submit">Add Student</button>
+      </form>
+
+      <input type="text" id="searchInput" placeholder="Search students...">
+
+      <p id="message"></p>
+
+      <div id="studentList" class="student-list"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

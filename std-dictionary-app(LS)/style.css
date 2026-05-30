@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 50px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px gray;
+}
+
+h1 {
+  text-align: center;
+  color: #222222;
+}
+
+.student-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+#searchInput {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 16px;
+  border: none;
+  background-color: #222222;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #444444;
+}
+
+#message {
+  text-align: center;
+  font-weight: bold;
+  color: crimson;
+}
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.student-card {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+}
+
+.student-card h3 {
+  margin-top: 0;
+  color: #222222;
+}
+
+.student-card p {
+  margin: 8px 0;
+}
+
+.delete-btn {
+  background-color: crimson;
+  margin-top: 10px;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
+
+@media (max-width: 700px) {
+  .student-form {
+    grid-template-columns: 1fr;
+  }
+}
